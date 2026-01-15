@@ -242,11 +242,11 @@ def check_api_key(session: Session, raw_api_key: str):
         print("API key not found")
         return False
 
-    if api_key_record.expiresAt and api_key_record.expiresAt < datetime.now(
-        timezone.utc
-    ):
-        print(f"API key {api_key_record.id} has expired.")
-        return False
+    # if api_key_record.expiresAt and api_key_record.expiresAt < datetime.now(
+    #     timezone.utc
+    # ):
+    #     print(f"API key {api_key_record.id} has expired.")
+    #     return False
 
     # api_key_record.lastUsed = datetime.now(timezone.utc)
     return api_key_record
